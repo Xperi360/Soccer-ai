@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>NDPA/Security Prototype</title>
+  <link rel="stylesheet" href="./styles.css"/>
+</head>
+<body>
+  <header>
+    <h1>NDPA 2023 + Security Prototype</h1>
+    <nav>
+      <button data-view="consent">Consent</button>
+      <button data-view="privacy">Privacy Policy</button>
+      <button data-view="mydata">My Data (DSAR)</button>
+      <button data-view="profile">Profile</button>
+      <button data-view="deletion">Deletion Request</button>
+      <button data-view="legal">Legal Artifacts</button>
+      <button data-view="admin">Admin Export</button>
+      <button data-view="audit">Audit Log</button>
+      <button data-view="outbox">Outbox</button>
+    </nav>
+  </header>
+  <main id="app"></main>
+  <footer>
+    <span>Prototype only. No backend. Simulated DB + RLS.</span>
+  </footer>
+  <script src="./app.js"></script>
+</body>
+</html>
